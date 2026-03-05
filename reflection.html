@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reflection - Gaffud</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .refl-container { max-width: 700px; margin: 50px auto; padding: 20px; text-align: center; color: white; }
+        
+        /* Interactive Logic */
+        .refl-input { display: none; }
+        .refl-content { 
+            display: none; 
+            background: rgba(255, 255, 255, 0.1); 
+            padding: 20px; 
+            border-radius: 15px; 
+            margin-top: 20px; 
+            text-align: left;
+            line-height: 1.6;
+            border: 1px dashed #e67e22;
+        }
+
+        /* Kapag clinick ang button, lalabas ang reflection */
+        .refl-input:checked + .interactive-btn + .refl-content {
+            display: block;
+            animation: fadeIn 0.5s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="carbs.html">Carbs</a>
+    <a href="lipids.html">Lipids</a>
+    <a href="proteins.html">Proteins</a>
+    <a href="nucleic.html">DNA & RNA</a>
+    <a href="quiz.html">Take Quiz</a>
+    <a href="reflection.html" class="refl-link">Reflection</a>
+</nav>
+
+<div class="refl-container">
+    <h1>My Project Reflection</h1>
+    <p>Click the button below to read my thoughts on this project.</p>
+
+    <input type="checkbox" id="showRefl" class="refl-input">
+    <label for="showRefl" class="interactive-btn">Read Reflection</label>
+
+    <div class="refl-content">
+        
+        <p>In this project, I learned about the four main biomolecules: carbohydrates, lipids, proteins, and nucleic acids. These are basically the building blocks of life. I figured out how they all have different jobs, like how carbohydrates give us quick energy while nucleic acids store our genetic info. Building this also helped me get better at web dev because I had to set up different pages and make sure the navigation between them actually worked.</p>
+        
+        <p>For the animations and interactive parts, I used pure CSS logic. I basically used a "checkbox hack" where I linked labels to hidden checkboxes or radio buttons to control what shows up on the screen. By using CSS selectors like the plus sign or tilde along with the checked state, I made the text boxes pop up and the quiz buttons change color without needing any JavaScript. It made the whole site feel smooth and kept the code simple.</p>
+    </div>
+</div>
+
+<footer>
+    <p>Created by: Gaffud, Antonette Jane Ramos | Grade 11 TVL ICT STABILITY</p>
+</footer>
+
+</body>
+</html>

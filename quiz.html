@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Biomolecules Quiz</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        /* QUIZ LAYOUT */
+        .quiz-container {
+            padding: 150px 10%;
+        }
+        
+        .quiz-card {
+            background: rgba(255, 255, 255, 0.05);
+            padding: 40px;
+            border-radius: 30px;
+            backdrop-filter: blur(20px);
+        }
+        
+        .question {
+            margin-bottom: 40px;
+        }
+        
+        /* OPTIONS */
+        .options label {
+            display: block;
+            padding: 15px;
+            margin: 8px 0;
+            border-radius: 12px;
+            cursor: pointer;
+            background: rgba(255, 255, 255, 0.08);
+            transition: .3s;
+        }
+        
+        .options label:hover {
+            background: #38bdf8;
+            color: black;
+        }
+        
+        /* HIDE ANSWER */
+        .answer {
+            display: none;
+            margin-top: 10px;
+            font-weight: bold;
+        }
+        
+        /* RADIO STYLE INTERACTION */
+        input[type="radio"] {
+            display: none;
+        }
+        
+        input[type="radio"]:checked+label {
+            background: #38bdf8;
+            color: black;
+        }
+        
+        /* SHOW CORRECT ANSWER */
+        input[value="correct"]:checked~.answer {
+            display: block;
+            color: #38f8a8;
+        }
+        
+        /* RESET BUTTON */
+        .reset-btn {
+            display: inline-block;
+            padding: 15px 30px;
+            border-radius: 15px;
+            text-decoration: none;
+            font-weight: bold;
+            background: rgba(255, 255, 255, 0.08);
+            color: white;
+            transition: .3s;
+        }
+        
+        .reset-btn:hover {
+            background: #38bdf8;
+            color: black;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+
+<body>
+    
+   <nav>
+    <a href="index.html">Home</a>
+    <a href="carbs.html">Carbs</a>
+    <a href="lipids.html">Lipids</a>
+    <a href="proteins.html">Proteins</a>
+    <a href="nucleic.html">DNA & RNA</a>
+    <a href="quiz.html">Take Quiz</a>
+    <a href="reflection.html" class="refl-link">Reflection</a>
+</nav>
+
+    
+    <div class="quiz-container">
+        <div class="quiz-card">
+            
+            <h2>Biomolecules Interactive Quiz</h2>
+            
+            <!-- QUESTION 1 -->
+            <div class="question">
+                <p><b>1. Which biomolecule gives quick energy?</b></p>
+                
+                <div class="options">
+                    <input type="radio" name="q1" id="q1a">
+                    <label for="q1a">Lipids</label>
+                    
+                    <input type="radio" name="q1" id="q1b">
+                    <label for="q1b">Proteins</label>
+                    
+                    <input type="radio" name="q1" id="q1c" value="correct">
+                    <label for="q1c">Carbohydrates</label>
+                    
+                    <input type="radio" name="q1" id="q1d">
+                    <label for="q1d">DNA</label>
+                    
+                    <div class="answer">✅ Correct Answer: Carbohydrates</div>
+                </div>
+            </div>
+            
+            <!-- QUESTION 2 -->
+            <div class="question">
+                <p><b>2. Which stores long-term energy?</b></p>
+                
+                <div class="options">
+                    <input type="radio" name="q2" id="q2a">
+                    <label for="q2a">DNA</label>
+                    
+                    <input type="radio" name="q2" id="q2b" value="correct">
+                    <label for="q2b">Lipids</label>
+                    
+                    <input type="radio" name="q2" id="q2c">
+                    <label for="q2c">RNA</label>
+                    
+                    <input type="radio" name="q2" id="q2d">
+                    <label for="q2d">Enzymes</label>
+                    
+                    <div class="answer">✅ Correct Answer: Lipids</div>
+                </div>
+            </div>
+            
+            <!-- QUESTION 3 -->
+            <div class="question">
+                <p><b>3. Proteins are made of?</b></p>
+                
+                <div class="options">
+                    <input type="radio" name="q3" id="q3a">
+                    <label for="q3a">Glucose</label>
+                    
+                    <input type="radio" name="q3" id="q3b" value="correct">
+                    <label for="q3b">Amino acids</label>
+                    
+                    <input type="radio" name="q3" id="q3c">
+                    <label for="q3c">Fatty acids</label>
+                    
+                    <input type="radio" name="q3" id="q3d">
+                    <label for="q3d">Nucleotides</label>
+                    
+                    <div class="answer">✅ Correct Answer: Amino acids</div>
+                </div>
+            </div>
+            
+            <!-- QUESTION 4 -->
+            <div class="question">
+                <p><b>4. DNA function?</b></p>
+                
+                <div class="options">
+                    <input type="radio" name="q4" id="q4a" value="correct">
+                    <label for="q4a">Store genetic information</label>
+                    
+                    <input type="radio" name="q4" id="q4b">
+                    <label for="q4b">Energy insulation</label>
+                    
+                    <input type="radio" name="q4" id="q4c">
+                    <label for="q4c">Muscle building only</label>
+                    
+                    <input type="radio" name="q4" id="q4d">
+                    <label for="q4d">Heat storage</label>
+                    
+                    <div class="answer">✅ Correct Answer: Store genetic information</div>
+                </div>
+            </div>
+            
+            <!-- QUESTION 5 -->
+            <div class="question">
+                <p><b>5. RNA helps in?</b></p>
+                
+                <div class="options">
+                    <input type="radio" name="q5" id="q5a">
+                    <label for="q5a">Energy storage</label>
+                    
+                    <input type="radio" name="q5" id="q5b" value="correct">
+                    <label for="q5b">Protein synthesis</label>
+                    
+                    <input type="radio" name="q5" id="q5c">
+                    <label for="q5c">Temperature control</label>
+                    
+                    <input type="radio" name="q5" id="q5d">
+                    <label for="q5d">Fat storage</label>
+                    
+                    <div class="answer">✅ Correct Answer: Protein synthesis</div>
+                </div>
+            </div>
+            
+            <div style="text-align:center; margin-top:40px;">
+                <a href="quiz.html" class="reset-btn">Reset Quiz</a>
+            </div>
+            
+        </div>
+    </div>
+    
+    <footer>
+        <p>Created by: Gaffud, Antonette Jane Ramos | Grade 11 TVL ICT STABILITY</p>
+    </footer>
+    
+</body>
+
+</html>
